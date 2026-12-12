@@ -6,6 +6,13 @@
 
 AI Scraping Defense Rust is a defensive service stack for detecting, throttling, deceiving, and blocking unwanted AI crawlers and automated scraping traffic. It combines request scoring, Redis-backed blocklists, webhook-driven security actions, tarpit content generation, CAPTCHA challenges, payment-aware crawler access, provider-aware model routing, admin operations, and edge automation services into a deployable Rust workspace.
 
+> **IIS security notice (CVE-2026-142748, NemesIIS):** This Rust stack does not
+> use classic ASP.NET/.NET Framework and is outside the affected application
+> runtime. If an IIS server fronts this stack and also runs classic ASP.NET,
+> install the applicable December 2026 .NET Framework security update on that
+> Windows host and restart it. See
+> [Microsoft's guidance](https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359).
+
 The project is designed for operators who need a fast, explicit, service-based control plane around bot detection and response. It can run locally with Cargo, as a Docker Compose stack, or as Kubernetes/Helm workloads.
 
 ## What's New Since v0.1.10
